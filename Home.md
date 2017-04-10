@@ -1,5 +1,5 @@
-# # #  Review for cs241 quiz5 network
-# # Short Answer Quesions
+# Review for cs241 quiz5 network
+# Short Answer Quesions
 # Q1
 **********What is a socket?**********
 # Q2
